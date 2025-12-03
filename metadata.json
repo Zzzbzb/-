@@ -1,0 +1,7 @@
+{
+  "name": "Gemini 3D Particle Controller",
+  "description": "A real-time 3D particle system controlled by hand gestures via Gemini Live API. Use your hands to expand/contract shapes.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
